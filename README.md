@@ -1,5 +1,7 @@
 # ？！群猪！？
 
+[V7 侧脸五官优化与对比](V7/README.md) · [V7 Blender 工程](V7/Apricot_V7.blend)
+
 [V6 游戏角色 GLB](V6/Apricot_V6.glb) · [V6 蒙皮工程](V6/Apricot_V6.blend) · [V6 操作与验证](V6/README.md)
 
 ![杏桃小猪站在雏菊和草叶之间，V6 低模动态材质第 1 帧](V6/checks/Garden_001.png)
